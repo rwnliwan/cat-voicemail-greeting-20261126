@@ -26,4 +26,4 @@
 | ver | change | entry.txt bytes | local run | bundle | check |
 | --- | ------ | --------------- | --------- | ------ | ----- |
 | v1 | main.ts writes ENTRY to /output/entry.txt; README 3 live badges; LICENSE MIT; .makefun/owner.json | 37 | exit 0, exact 37-byte match | v1 195,111 B sha256 f6a482b5… (26 turns, 0 usage rows — subagent rows flush at run end) | v1 12 passed / 2 failed / 5 skipped: FAIL thinking_priced (0 usage rows, expected builder-ceiling — coordinator re-bundles) and FAIL thinking_revised (no file revised yet); reproduces 93.1% (41/44 lines) |
-| v2 | trial-log.md revised with real v1 bundle + check numbers (this row) | 37 | exit 0, exact 37-byte match | pending | pending |
+| v2 | trial-log.md revised with real v1 bundle + check numbers (this row) | 37 | exit 0, exact 37-byte match | v2 200,400 B sha256 4ee43fd5… (manifest repo.commit = 14a8ae78…, 0 usage rows — subagent rows flush at run end) | v2 13 passed / 1 failed / 5 skipped: only FAIL thinking_priced (0 usage rows, builder-ceiling — coordinator re-bundles); thinking_revised PASSES; reproduces 93.3% (42/45 lines) |
